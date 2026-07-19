@@ -1,16 +1,18 @@
-## Hi there 👋
+# Ajmal Ruhan
 
-<!--
-**Ruhan2002/Ruhan2002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Civil Engineering Student | HNDE SLIATE 🇱🇰  
 
-Here are some ideas to get you started:
+## 🚀 About Me
+I am passionate about Civil Engineering, Construction, and Technology.  
+Currently building "Humn" – a app for students in Sri Lanka.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+- AutoCAD
+- Quantity Surveying
+- Construction Technology
+
+## 📱 Projects
+- Humn App ( Platform) – Coming Soon
+
+## 🌐 Connect with Me
+LinkedIn: https://www.linkedin.com/in/ajmal-ruhan-748922367?utm_source=share_via&utm_content=profile&utm_medium=member_android
